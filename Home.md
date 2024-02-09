@@ -8,11 +8,10 @@ In order to complete the lab, we discussed as a class that an ordinary different
 # Overview
 Describe how we apply the Euler method to approximate how the number of Uranium atoms declines as a function of time.
 We applied the differential equation to describe how the number of uranium nuclei survive as a function of time by taking the derivate of the number of nuclei present(n) and the derivate of the half life of the nuclei(t). That differential equation is the Euler's method which we can then substitute into the Taylor expansion series equation. First, We start with the Euler's Method equation  
-```
 $ \frac{dN}{dt} = - \frac{N}{\tau} $
-```
+
 The derivation is below.
-```
+
 1. Separate variables
 $ \frac{dN}{N} = - \frac{dt}{\tau} $
 2. Integrate
@@ -23,11 +22,11 @@ $ e^{ln(N/N_0)} = e^{-\frac{1}{\tau} t} $
 $ N/N_0 = e^{-\frac{t}{\tau}} $
 4. This gives the analytic solution to how the number of nuclei changes with time:
 $ N(t) = N_0 e^{-\frac{t}{\tau}} $
-```
+
 We could solve it analytically, but the lab shows a clear image to examine how numerical values effect our results. So, we substitute the Euler's method into the Taylor series expansion 
-```
+
 $ N(t + Δt) ≈ N(t) - \frac{N}{\tau} \Delta t $
-```
+
 
 
 Describe does the time step in the Euler method affect the accuracy of your results. Include the graph that illustrates how the time step affects the accuracy of your results.
