@@ -25,9 +25,9 @@ $N(t) = N_0 e^{-\frac{t}{\tau}}$
 
 We could solve it analytically, but the lab shows a clear image to examine how numerical values effect our results. So, we substitute the Euler's method into the Taylor series expansion 
 ## Euler's Method
-```
+
 $N(t + Δt) ≈ N(t) - \frac{N}{\tau} \Delta t$
-```
+
 ## Code to Compute Calculation
 To start our code, we wrote the function Initialize that takes in the values of initial number of nuclei(n0), the decay half-life of the nuclei(tau), how long to calculate N and time (tmax) and the time step to use for advancing the system(dt). The function initialize calculates nsteps=(tmax/dt) and assigns arrays to time and number of nuclei which is nsteps long.
 ```
