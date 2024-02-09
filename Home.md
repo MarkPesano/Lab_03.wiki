@@ -112,5 +112,8 @@ plt.ylabel("Nuclei")
 plt.title("Nuclei v Time")
 plt.legend()
 ```
+## Graph
 The code produced the graph:
 ![image](https://github.com/MarkPesano/Lab_03/assets/156947487/a684c02c-5a14-40f5-ac14-4c1baf1d03b1)
+
+As the graph shows, as we change the steps, the points on the graph are farther away to the corresponding function as the time step was increased. The accuracy between these points are less accurate to the function with a lower number of time steps. This shows how the Euler's method is great at approximating, since we can repeat these calculations with smaller number of steps to be even more precise of our results. 
