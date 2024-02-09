@@ -8,7 +8,7 @@ In order to complete the lab, we discussed as a class that an ordinary different
 # Overview
 Describe how we apply the Euler method to approximate how the number of Uranium atoms declines as a function of time.
 We applied the differential equation to describe how the number of uranium nuclei survive as a function of time by taking the derivate of the number of nuclei present(n) and the derivate of the half life of the nuclei(t). That differential equation is the Euler's method which we can then substitute into the Taylor expansion series equation. First, We start with the Euler's Method equation  
-$ \frac{dN}{dt} = - \frac{N}{\tau} $
+$\frac{dN}{dt} = - \frac{N}{\tau}$
 
 The derivation is below.
 
