@@ -13,19 +13,19 @@ $\frac{dN}{dt} = - \frac{N}{\tau}$
 The derivation is below.
 
 1. Separate variables
-$ \frac{dN}{N} = - \frac{dt}{\tau} $
+$\frac{dN}{N} = - \frac{dt}{\tau}$
 2. Integrate
-$ \int_{N_0}^N \frac{dN}{N} = - \int_0^t \frac{dt}{\tau} $
-$ ln(N/N_0) = -\frac{1}{\tau} t $
+$\int_{N_0}^N \frac{dN}{N} = - \int_0^t \frac{dt}{\tau}$
+$ln(N/N_0) = -\frac{1}{\tau} t$
 3. Raise each side to the exponential
-$ e^{ln(N/N_0)} = e^{-\frac{1}{\tau} t} $
-$ N/N_0 = e^{-\frac{t}{\tau}} $
+$e^{ln(N/N_0)} = e^{-\frac{1}{\tau} t}$
+$N/N_0 = e^{-\frac{t}{\tau}}$
 4. This gives the analytic solution to how the number of nuclei changes with time:
-$ N(t) = N_0 e^{-\frac{t}{\tau}} $
+$N(t) = N_0 e^{-\frac{t}{\tau}}$
 
 We could solve it analytically, but the lab shows a clear image to examine how numerical values effect our results. So, we substitute the Euler's method into the Taylor series expansion 
 
-$ N(t + Δt) ≈ N(t) - \frac{N}{\tau} \Delta t $
+$N(t + Δt) ≈ N(t) - \frac{N}{\tau} \Delta t$
 
 
 
